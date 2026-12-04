@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowcalc-mcp"
+version = "1.0.0"
+description = "Zero-hallucination deterministic fluid, pump NPSHa, and industrial fan/duct sizing MCP server."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+flowcalc-mcp = "flowcalc_mcp.server:main"
