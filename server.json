@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hry4721-cloud/flowcalc-mcp",
+  "title": "FlowCalc & FanCalc Engineering MCP Server",
+  "description": "Zero-hallucination deterministic fluid, pump NPSHa, and industrial fan/duct sizing MCP server (14/14 verified benchmarks).",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/hry4721-cloud/flowcalc-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registry": "pypi",
+      "identifier": "flowcalc-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

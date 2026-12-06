@@ -1,5 +1,7 @@
 # FlowCalc MCP Server (`flowcalc-mcp`)
 
+<!-- mcp-name: io.github.hry4721-cloud/flowcalc-mcp -->
+
 Zero-hallucination deterministic MCP Server for **Darcy-Weisbach pipe pressure drop, pump TDH/NPSHa, and industrial fan/duct sizing**.
 
 Instead of letting an LLM guess steam tables, friction factors, or cold-start fan power, `flowcalc-mcp` executes auditable Python physics validated against **14/14 engineering benchmark groups**.

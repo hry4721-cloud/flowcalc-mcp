@@ -9,7 +9,20 @@ description = "Zero-hallucination deterministic fluid, pump NPSHa, and industria
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
+keywords = ["mcp", "fluid-mechanics", "hvac", "pump", "npsh", "fan", "darcy-weisbach", "engineering"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Physics",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://flowcalc-6wt.pages.dev/"
+Repository = "https://github.com/hry4721-cloud/flowcalc-mcp"
+Documentation = "https://flowcalc-6wt.pages.dev/ref/en/"
 
 [project.scripts]
 flowcalc-mcp = "flowcalc_mcp.server:main"
